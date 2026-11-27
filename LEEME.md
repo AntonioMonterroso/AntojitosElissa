@@ -4,6 +4,13 @@ Versión de la demo personalizada para **Antojitos Elissa** (primer prospecto). 
 
 Tomado de su Facebook y su fachada: logo (`img/logo.jpg`, recortado en `img/logo-circ.jpg`), colores (turquesa y crema del logo, rosa de la fachada), «Para comer aquí / Para llevar», menú de la pizarra y horario (lunes a jueves, sábado y domingo de 5:00 a 10:00 p. m.; viernes cerrado). Los reportes de ejemplo respetan ese horario.
 
+## Estructura (desde 2026-11-26)
+
+- `index.html` + `css/propuesta.css` + `js/propuesta.js`: la **propuesta** (lo que se abre en https://studiomonterroso.com/AntojitosElissa/), con recorrido en vivo de 5 pasos (teléfono del cliente + Mostrador, PIN automático) y planes con botón de IVA.
+- `demo/index.html`: la página de Elissa y el sistema completo (antes estaba en la raíz). Entrada del personal en `demo/#/demo`.
+- `documento/propuesta.html` → `Propuesta Antojitos Elissa.pdf` (6 hojas carta). Ninguno de los dos se sube al repo.
+- Precios: Sistema completo Q 1,200.00 + Q 350.00/mes (recomendado) · Página + pedidos en línea Q 1,000.00 + Q 250.00/mes. Se cambian en `PLANES` de js/propuesta.js y en la hoja 4 y 6 del documento.
+
 ## Por confirmar con el cliente
 
 - **Precios** leídos de la pizarra: tostadas Q8 (pollo, verdura, verdura con pollo, frijol, requesón) y Q9 (mixta, carne); panes Q10 (mixto, carne) y Q9 (pollo, frijol, requesón); enrolladas de pollo Q16 y mixtas Q14.
