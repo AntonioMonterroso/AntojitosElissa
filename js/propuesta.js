@@ -11,13 +11,13 @@
     {
       id: "completo", rec: true, nombre: "Sistema completo",
       para: "Todo el negocio en un solo lugar: mesas, mostrador, caja e inventario.",
-      arranque: 1200, mes: 350,
+      arranque: 1250, mes: 400,
       items: ["Todo lo de Página + pedidos en línea", "Menú QR en cada mesa", "Mostrador en teléfono o tablet", "Cobro en efectivo, transferencia, tarjeta y link", "Inventario con recetas", "Cierre del día y reportes de ventas"]
     },
     {
       id: "pagina", nombre: "Página + pedidos en línea",
       para: "Para recibir pedidos para llevar y a domicilio sin anotar nada.",
-      arranque: 1000, mes: 250,
+      arranque: 1000, mes: 300,
       items: ["Su página con menú, horario y cómo llegar", "Pedidos para llevar y a domicilio", "Aviso de cada pedido por WhatsApp", "Seguimiento del pedido para el cliente", "Pago por transferencia con los datos de su cuenta", "Menú y precios editables desde el teléfono"]
     }
   ];
